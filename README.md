@@ -1,4 +1,10 @@
-# 南澜记 V6.10.31 · 南行听弦
+# 南澜记 V6.10.32 · 檐下轻声
+
+[六卷与六篇番外完整开发试玩](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.32.html?play=full) · [直接试听夏日庭院](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.32.html?season=summer#season-yard)
+
+宅院轻弦与檐雨已重新混音。庭院与檐廊、后灶、洗衣小院和晒台沿用同一段配乐，晴夏蝉声从远处渐入。
+
+## 南澜记 V6.10.31 · 南行听弦
 
 [开始或继续完整六卷与番外](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.31.html?play=full) · [回看开场画卷](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.31.html#opening)
 

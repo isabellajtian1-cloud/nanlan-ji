@@ -1,4 +1,10 @@
-# 南澜记 V6.10.30 · 山海入景
+# 南澜记 V6.10.31 · 南行听弦
+
+[开始或继续完整六卷与番外](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.31.html?play=full) · [回看开场画卷](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.31.html#opening)
+
+京城、南行与旧宅门前配有三段同主题的原创轻弦与箫声。解压后打开 index.html。
+
+## 南澜记 V6.10.30 · 山海入景
 
 [开始或继续完整六卷与番外](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.30.html?play=full) · [雨中逛集市](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.30.html?sky=shower&place=market#weather-yard) · [从檐廊试走](https://isabellajtian1-cloud.github.io/nanlan-ji/play-6.10.30.html#home-veranda)
 

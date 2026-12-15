@@ -282,7 +282,7 @@ function pick(a){
  else showDialog(a);
  save();render()}
 function walkTo(k){goal=50+90*k;dock=k;hover=k;beep(71)}
-document.addEventListener('click',ev=>{let b=ev.target.closest('[data-do]');if(b&&ready){ev.preventDefault();pick(b.dataset.do)}else if(ev.target.classList.contains('shade'))showDialog('')});
+document.addEventListener('click',ev=>{let b=ev.target.closest('[data-do]');if(b&&ready){ev.preventDefault();pick(b.dataset.do)}else if(dialog!=='land'&&ev.target.classList.contains('shade'))showDialog('')});
 document.addEventListener('keydown',e=>{if(e.repeat||!ready)return;if(e.key==='Escape'){if(dialog)showDialog('');else if(net)net=null;else if(screen==='sea')showDialog('pause');else if(screen==='quiet')go('aqua');else if(screen==='aqua')go('port');else go('title')}
  else if(!dialog&&!e.target.closest('button,a')&&e.key==='Enter'){if(screen==='title')pick('start');else if(screen==='port')walkTo(clamp(Math.round((walk-50)/90),0,6))}
  else if(!dialog&&screen==='port'&&['ArrowLeft','ArrowRight'].includes(e.key)){goal=clamp(goal+(e.key==='ArrowLeft'?-90:90),50,590);hover=Math.round((goal-50)/90);dock=null}
@@ -354,7 +354,16 @@ C.onpointermove=e=>{
  if(net.round&&dist(p,net.p)<10)return;if(len<1.6)return;net.round=false;
  if(net.used+len+dist(p,net.p)>483+s.run.gear[0]*24)return;
  net.path.push(p);net.used+=len}
-C.onpointerup=e=>{if(net&&net.id===e.pointerId&&screen==='sea'&&!dialog)haul()};
+let endedTouch;
+C.onpointerup=e=>{if(net&&net.id===e.pointerId&&screen==='sea'&&!dialog){
+ if(e.pointerType==='touch')endedTouch={x:e.clientX,y:e.clientY,at:performance.now()};
+ haul()
+}};
+document.addEventListener('click',e=>{
+ const t=endedTouch;endedTouch=null;
+ if(t&&performance.now()-t.at<460&&Math.hypot(t.x-e.clientX,t.y-e.clientY)<12){e.preventDefault();e.stopImmediatePropagation()}
+},true);
+document.addEventListener('pointerdown',()=>{endedTouch=null},true);
 C.onpointercancel=()=>{net=null;if(screen==='sea')render()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){net=null;save();if(audio)audio.suspend().catch(()=>{})}
  else{if(s.sound&&audio)sound();if(ready)render()}});
